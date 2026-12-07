@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-04 06:18 KST",
-  "regime": "bull",
-  "regime_rationale": "S&P 500이 7406로 200일 이동평균(7365)보다 +0.56% 위치, VIX는 18.42. 이를 종합하여 BULL 시장으로 판정.",
+  "updated_at": "2026-12-07 11:57 KST",
+  "regime": "mixed",
+  "regime_rationale": "S&P 500이 7297로 200일 이동평균(7367)보다 -0.95% 위치, VIX는 21.67. 이를 종합하여 MIXED 시장으로 판정.",
   "excluded": [
     "AAPL",
     "AMZN",
@@ -13,9 +13,9 @@
     "TSLA"
   ],
   "market": {
-    "sp500_price": 7405.98,
-    "sp500_200dma_pct": 0.56,
-    "vix": 18.42,
+    "sp500_price": 7297.07,
+    "sp500_200dma_pct": -0.95,
+    "vix": 21.67,
     "new_highs": null,
     "new_lows": null
   },
@@ -24,111 +24,111 @@
       "ticker": "ARES",
       "name": "Ares Management Corporation",
       "ex_date": "2026-12-17",
-      "yield_pct": 3.93,
+      "yield_pct": 3.92,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-17, 배당률 3.93%"
+      "note_kr": "배당락일 2026-12-17, 배당률 3.92%"
     },
     {
       "ticker": "CCI",
       "name": "Crown Castle Inc.",
       "ex_date": "2026-12-15",
-      "yield_pct": 5.08,
+      "yield_pct": 4.95,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-15, 배당률 5.08%"
+      "note_kr": "배당락일 2026-12-15, 배당률 4.95%"
+    },
+    {
+      "ticker": "CRM",
+      "name": "Salesforce, Inc.",
+      "ex_date": "2026-12-17",
+      "yield_pct": 98.0,
+      "consensus": "Buy",
+      "sources": [
+        "yahoo"
+      ],
+      "note_kr": "배당락일 2026-12-17, 배당률 98.00%"
     },
     {
       "ticker": "DLR",
       "name": "Digital Realty Trust, Inc.",
       "ex_date": "2026-12-15",
-      "yield_pct": 2.85,
+      "yield_pct": 2.88,
       "consensus": "Strong Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-15, 배당률 2.85%"
+      "note_kr": "배당락일 2026-12-15, 배당률 2.88%"
     },
     {
       "ticker": "DOC",
       "name": "Healthpeak Properties, Inc.",
       "ex_date": "2026-12-18",
-      "yield_pct": 5.95,
+      "yield_pct": 5.89,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-18, 배당률 5.95%"
+      "note_kr": "배당락일 2026-12-18, 배당률 5.89%"
+    },
+    {
+      "ticker": "DTE",
+      "name": "DTE Energy Company",
+      "ex_date": "2026-12-21",
+      "yield_pct": 3.38,
+      "consensus": "Buy",
+      "sources": [
+        "yahoo"
+      ],
+      "note_kr": "배당락일 2026-12-21, 배당률 3.38%"
     },
     {
       "ticker": "DVN",
       "name": "Devon Energy Corporation",
       "ex_date": "2026-12-15",
-      "yield_pct": 2.86,
+      "yield_pct": 2.94,
       "consensus": "Strong Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-15, 배당률 2.86%"
+      "note_kr": "배당락일 2026-12-15, 배당률 2.94%"
     },
     {
       "ticker": "EXR",
       "name": "Extra Space Storage Inc",
       "ex_date": "2026-12-15",
-      "yield_pct": 4.07,
+      "yield_pct": 4.01,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-15, 배당률 4.07%"
+      "note_kr": "배당락일 2026-12-15, 배당률 4.01%"
     },
     {
       "ticker": "HBAN",
       "name": "Huntington Bancshares Incorpora",
       "ex_date": "2026-12-18",
-      "yield_pct": 4.23,
+      "yield_pct": 4.34,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-18, 배당률 4.23%"
+      "note_kr": "배당락일 2026-12-18, 배당률 4.34%"
     },
     {
       "ticker": "HCA",
       "name": "HCA Healthcare, Inc.",
       "ex_date": "2026-12-15",
-      "yield_pct": 68.0,
+      "yield_pct": 66.0,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-15, 배당률 68.00%"
-    },
-    {
-      "ticker": "IRM",
-      "name": "Iron Mountain Incorporated (Del",
-      "ex_date": "2026-12-15",
-      "yield_pct": 3.7,
-      "consensus": "Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2026-12-15, 배당률 3.70%"
-    },
-    {
-      "ticker": "MSI",
-      "name": "Motorola Solutions, Inc.",
-      "ex_date": "2026-12-15",
-      "yield_pct": 96.0,
-      "consensus": "Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2026-12-15, 배당률 96.00%"
+      "note_kr": "배당락일 2026-12-15, 배당률 66.00%"
     }
   ],
   "recommend": [
@@ -138,11 +138,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 112.5,
-      "peg": 1.43,
+      "peg": 1.48,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 112.5%, PEG 1.43"
+      "note_kr": "EPS 성장 112.5%, PEG 1.48"
     },
     {
       "ticker": "ALB",
@@ -150,11 +150,11 @@
       "mentions_7d": null,
       "consensus": "Buy",
       "eps_growth_12m_pct": 81.6,
-      "peg": 1.18,
+      "peg": 1.21,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 81.6%, PEG 1.18"
+      "note_kr": "EPS 성장 81.6%, PEG 1.21"
     },
     {
       "ticker": "ANET",
@@ -162,11 +162,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 82.1,
-      "peg": 1.23,
+      "peg": 1.25,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 82.1%, PEG 1.23"
+      "note_kr": "EPS 성장 82.1%, PEG 1.25"
     },
     {
       "ticker": "APH",
@@ -174,11 +174,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 61.2,
-      "peg": 1.13,
+      "peg": 1.14,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 61.2%, PEG 1.13"
+      "note_kr": "EPS 성장 61.2%, PEG 1.14"
     },
     {
       "ticker": "APP",
@@ -198,11 +198,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 215.3,
-      "peg": 1.03,
+      "peg": 1.04,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 215.3%, PEG 1.03"
+      "note_kr": "EPS 성장 215.3%, PEG 1.04"
     },
     {
       "ticker": "BG",
@@ -222,11 +222,11 @@
       "mentions_7d": null,
       "consensus": "Buy",
       "eps_growth_12m_pct": 46.1,
-      "peg": 1.04,
+      "peg": 1.05,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 46.1%, PEG 1.04"
+      "note_kr": "EPS 성장 46.1%, PEG 1.05"
     },
     {
       "ticker": "CEG",
@@ -234,23 +234,23 @@
       "mentions_7d": null,
       "consensus": "Buy",
       "eps_growth_12m_pct": 74.5,
-      "peg": 0.64,
+      "peg": 0.65,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 74.5%, PEG 0.64"
+      "note_kr": "EPS 성장 74.5%, PEG 0.65"
     },
     {
-      "ticker": "COIN",
-      "name": "Coinbase Global, Inc.",
+      "ticker": "COF",
+      "name": "Capital One Financial Corporati",
       "mentions_7d": null,
-      "consensus": "Buy",
-      "eps_growth_12m_pct": 67.4,
-      "peg": 0.45,
+      "consensus": "Strong Buy",
+      "eps_growth_12m_pct": 16.2,
+      "peg": 1.5,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 67.4%, PEG 0.45"
+      "note_kr": "EPS 성장 16.2%, PEG 1.50"
     }
   ],
   "notes": "가격·펀더멘털은 yfinance(Yahoo Finance), 애널리스트 컨센서스는 Alpha Vantage 우선(실패 시 yfinance 폴백) 기준. 매수 전 증권사 공식 데이터로 재확인 필요."
