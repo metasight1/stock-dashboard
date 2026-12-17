@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14 18:46 KST",
+  "updated_at": "2026-12-17 11:01 KST",
   "regime": "mixed",
-  "regime_rationale": "S&P 500이 7066로 200일 이동평균(7374)보다 -4.18% 위치, VIX는 22.87. 이를 종합하여 MIXED 시장으로 판정.",
+  "regime_rationale": "S&P 500이 6974로 200일 이동평균(7375)보다 -5.44% 위치, VIX는 23.77. 이를 종합하여 MIXED 시장으로 판정.",
   "excluded": [
     "AAPL",
     "AMZN",
@@ -13,122 +13,111 @@
     "TSLA"
   ],
   "market": {
-    "sp500_price": 7066.17,
-    "sp500_200dma_pct": -4.18,
-    "vix": 22.87,
+    "sp500_price": 6974.08,
+    "sp500_200dma_pct": -5.44,
+    "vix": 23.77,
     "new_highs": null,
     "new_lows": null
   },
   "dividend": [
     {
-      "ticker": "APH",
-      "name": "Amphenol Corporation",
-      "ex_date": "2026-12-22",
-      "yield_pct": 80.0,
+      "ticker": "AMT",
+      "name": "American Tower Corporation (REI",
+      "ex_date": "2026-12-29",
+      "yield_pct": 3.78,
       "consensus": "Strong Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-22, 배당률 80.00%"
+      "note_kr": "배당락일 2026-12-29, 배당률 3.78%"
     },
     {
-      "ticker": "AVGO",
-      "name": "Broadcom Inc.",
-      "ex_date": "2026-12-21",
-      "yield_pct": 82.0,
-      "consensus": "Strong Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2026-12-21, 배당률 82.00%"
-    },
-    {
-      "ticker": "DHR",
-      "name": "Danaher Corporation",
-      "ex_date": "2026-12-23",
-      "yield_pct": 72.0,
-      "consensus": "Strong Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2026-12-23, 배당률 72.00%"
-    },
-    {
-      "ticker": "DTE",
-      "name": "DTE Energy Company",
-      "ex_date": "2026-12-21",
-      "yield_pct": 3.53,
+      "ticker": "FITB",
+      "name": "Fifth Third Bancorp",
+      "ex_date": "2026-12-31",
+      "yield_pct": 3.68,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-21, 배당률 3.53%"
+      "note_kr": "배당락일 2026-12-31, 배당률 3.68%"
     },
     {
       "ticker": "GE",
       "name": "GE Aerospace",
       "ex_date": "2026-12-28",
-      "yield_pct": 54.0,
+      "yield_pct": 56.0,
       "consensus": "Strong Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-28, 배당률 54.00%"
+      "note_kr": "배당락일 2026-12-28, 배당률 56.00%"
     },
     {
       "ticker": "HUM",
       "name": "Humana Inc.",
       "ex_date": "2026-12-24",
-      "yield_pct": 85.0,
+      "yield_pct": 87.0,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-24, 배당률 85.00%"
+      "note_kr": "배당락일 2026-12-24, 배당률 87.00%"
     },
     {
-      "ticker": "MDT",
-      "name": "Medtronic plc.",
-      "ex_date": "2026-12-23",
-      "yield_pct": 3.15,
+      "ticker": "INVH",
+      "name": "Invitation Homes Inc.",
+      "ex_date": "2026-12-29",
+      "yield_pct": 4.53,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-23, 배당률 3.15%"
+      "note_kr": "배당락일 2026-12-29, 배당률 4.53%"
+    },
+    {
+      "ticker": "MDLZ",
+      "name": "Mondelez International, Inc.",
+      "ex_date": "2026-12-31",
+      "yield_pct": 3.3,
+      "consensus": "Buy",
+      "sources": [
+        "yahoo"
+      ],
+      "note_kr": "배당락일 2026-12-31, 배당률 3.30%"
     },
     {
       "ticker": "MKC",
       "name": "McCormick & Company, Incorporat",
       "ex_date": "2026-12-28",
-      "yield_pct": 4.21,
+      "yield_pct": 4.19,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-28, 배당률 4.21%"
+      "note_kr": "배당락일 2026-12-28, 배당률 4.19%"
     },
     {
       "ticker": "PM",
       "name": "Philip Morris International Inc",
       "ex_date": "2026-12-24",
-      "yield_pct": 3.57,
+      "yield_pct": 3.52,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-24, 배당률 3.57%"
+      "note_kr": "배당락일 2026-12-24, 배당률 3.52%"
     },
     {
-      "ticker": "STX",
-      "name": "Seagate Technology Holdings PLC",
-      "ex_date": "2026-12-23",
-      "yield_pct": 60.0,
-      "consensus": "Strong Buy",
+      "ticker": "USB",
+      "name": "U.S. Bancorp",
+      "ex_date": "2026-12-31",
+      "yield_pct": 4.2,
+      "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2026-12-23, 배당률 60.00%"
+      "note_kr": "배당락일 2026-12-31, 배당률 4.20%"
     }
   ],
   "recommend": [
@@ -138,23 +127,23 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 112.5,
-      "peg": 1.37,
+      "peg": 1.32,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 112.5%, PEG 1.37"
+      "note_kr": "EPS 성장 112.5%, PEG 1.32"
     },
     {
       "ticker": "ALB",
       "name": "Albemarle Corporation",
       "mentions_7d": null,
       "consensus": "Buy",
-      "eps_growth_12m_pct": 69.7,
+      "eps_growth_12m_pct": 63.0,
       "peg": 1.11,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 69.7%, PEG 1.11"
+      "note_kr": "EPS 성장 63.0%, PEG 1.11"
     },
     {
       "ticker": "ANET",
@@ -174,11 +163,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 61.2,
-      "peg": 1.03,
+      "peg": 1.01,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 61.2%, PEG 1.03"
+      "note_kr": "EPS 성장 61.2%, PEG 1.01"
     },
     {
       "ticker": "APP",
@@ -198,11 +187,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 84.6,
-      "peg": 0.86,
+      "peg": 0.85,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 84.6%, PEG 0.86"
+      "note_kr": "EPS 성장 84.6%, PEG 0.85"
     },
     {
       "ticker": "BG",
@@ -210,11 +199,11 @@
       "mentions_7d": null,
       "consensus": "Buy",
       "eps_growth_12m_pct": 94.7,
-      "peg": 0.74,
+      "peg": 0.73,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 94.7%, PEG 0.74"
+      "note_kr": "EPS 성장 94.7%, PEG 0.73"
     },
     {
       "ticker": "CAT",
@@ -234,11 +223,11 @@
       "mentions_7d": null,
       "consensus": "Buy",
       "eps_growth_12m_pct": 74.5,
-      "peg": 0.56,
+      "peg": 0.58,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 74.5%, PEG 0.56"
+      "note_kr": "EPS 성장 74.5%, PEG 0.58"
     },
     {
       "ticker": "COF",
@@ -246,11 +235,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 16.2,
-      "peg": 1.42,
+      "peg": 1.41,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 16.2%, PEG 1.42"
+      "note_kr": "EPS 성장 16.2%, PEG 1.41"
     }
   ],
   "notes": "가격·펀더멘털은 yfinance(Yahoo Finance), 애널리스트 컨센서스는 Alpha Vantage 우선(실패 시 yfinance 폴백) 기준. 매수 전 증권사 공식 데이터로 재확인 필요."
