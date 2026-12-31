@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28 10:52 KST",
-  "regime": "bull",
-  "regime_rationale": "S&P 500이 7431로 200일 이동평균(7391)보다 +0.54% 위치, VIX는 14.82. 이를 종합하여 BULL 시장으로 판정.",
+  "updated_at": "2026-12-31 11:07 KST",
+  "regime": "mixed",
+  "regime_rationale": "S&P 500이 7331로 200일 이동평균(7402)보다 -0.95% 위치, VIX는 16.82. 이를 종합하여 MIXED 시장으로 판정.",
   "excluded": [
     "AAPL",
     "AMZN",
@@ -13,56 +13,23 @@
     "TSLA"
   ],
   "market": {
-    "sp500_price": 7430.93,
-    "sp500_200dma_pct": 0.54,
-    "vix": 14.82,
+    "sp500_price": 7331.44,
+    "sp500_200dma_pct": -0.95,
+    "vix": 16.82,
     "new_highs": null,
     "new_lows": null
   },
   "dividend": [
     {
-      "ticker": "A",
-      "name": "Agilent Technologies, Inc.",
-      "ex_date": "2027-01-05",
-      "yield_pct": 57.0,
+      "ticker": "GEV",
+      "name": "GE Vernova Inc.",
+      "ex_date": "2027-01-12",
+      "yield_pct": 49.0,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2027-01-05, 배당률 57.00%"
-    },
-    {
-      "ticker": "CAH",
-      "name": "Cardinal Health, Inc.",
-      "ex_date": "2027-01-04",
-      "yield_pct": 74.0,
-      "consensus": "Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2027-01-04, 배당률 74.00%"
-    },
-    {
-      "ticker": "CMCSA",
-      "name": "Comcast Corporation",
-      "ex_date": "2027-01-06",
-      "yield_pct": 4.82,
-      "consensus": "Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2027-01-06, 배당률 4.82%"
-    },
-    {
-      "ticker": "FRT",
-      "name": "Federal Realty Investment Trust",
-      "ex_date": "2027-01-04",
-      "yield_pct": 4.2,
-      "consensus": "Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2027-01-04, 배당률 4.20%"
+      "note_kr": "배당락일 2027-01-12, 배당률 49.00%"
     },
     {
       "ticker": "GL",
@@ -76,59 +43,48 @@
       "note_kr": "배당락일 2027-01-08, 배당률 92.00%"
     },
     {
-      "ticker": "KDP",
-      "name": "Keurig Dr Pepper Inc.",
-      "ex_date": "2027-01-04",
-      "yield_pct": 2.75,
-      "consensus": "Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2027-01-04, 배당률 2.75%"
-    },
-    {
       "ticker": "MA",
       "name": "Mastercard Incorporated",
       "ex_date": "2027-01-08",
-      "yield_pct": 58.0,
+      "yield_pct": 59.0,
       "consensus": "Strong Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2027-01-08, 배당률 58.00%"
+      "note_kr": "배당락일 2027-01-08, 배당률 59.00%"
     },
     {
-      "ticker": "MRVL",
-      "name": "Marvell Technology, Inc.",
+      "ticker": "SYY",
+      "name": "Sysco Holdings Corporation",
       "ex_date": "2027-01-08",
-      "yield_pct": 15.0,
-      "consensus": "Strong Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2027-01-08, 배당률 15.00%"
-    },
-    {
-      "ticker": "PWR",
-      "name": "Quanta Services, Inc.",
-      "ex_date": "2027-01-04",
-      "yield_pct": 8.0,
-      "consensus": "Strong Buy",
-      "sources": [
-        "yahoo"
-      ],
-      "note_kr": "배당락일 2027-01-04, 배당률 8.00%"
-    },
-    {
-      "ticker": "ROP",
-      "name": "Roper Technologies, Inc.",
-      "ex_date": "2027-01-04",
-      "yield_pct": 88.0,
+      "yield_pct": 2.77,
       "consensus": "Buy",
       "sources": [
         "yahoo"
       ],
-      "note_kr": "배당락일 2027-01-04, 배당률 88.00%"
+      "note_kr": "배당락일 2027-01-08, 배당률 2.77%"
+    },
+    {
+      "ticker": "T",
+      "name": "AT&T Inc.",
+      "ex_date": "2027-01-11",
+      "yield_pct": 4.55,
+      "consensus": "Buy",
+      "sources": [
+        "yahoo"
+      ],
+      "note_kr": "배당락일 2027-01-11, 배당률 4.55%"
+    },
+    {
+      "ticker": "VZ",
+      "name": "Verizon Communications Inc.",
+      "ex_date": "2027-01-08",
+      "yield_pct": 5.5,
+      "consensus": "Buy",
+      "sources": [
+        "yahoo"
+      ],
+      "note_kr": "배당락일 2027-01-08, 배당률 5.50%"
     }
   ],
   "recommend": [
@@ -138,23 +94,23 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 112.5,
-      "peg": 1.46,
+      "peg": 1.45,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 112.5%, PEG 1.46"
+      "note_kr": "EPS 성장 112.5%, PEG 1.45"
     },
     {
       "ticker": "ALB",
       "name": "Albemarle Corporation",
       "mentions_7d": null,
       "consensus": "Buy",
-      "eps_growth_12m_pct": 92.2,
-      "peg": 1.17,
+      "eps_growth_12m_pct": 49.0,
+      "peg": 1.15,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 92.2%, PEG 1.17"
+      "note_kr": "EPS 성장 49.0%, PEG 1.15"
     },
     {
       "ticker": "ANET",
@@ -162,11 +118,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 82.1,
-      "peg": 1.45,
+      "peg": 1.44,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 82.1%, PEG 1.45"
+      "note_kr": "EPS 성장 82.1%, PEG 1.44"
     },
     {
       "ticker": "APH",
@@ -222,11 +178,11 @@
       "mentions_7d": null,
       "consensus": "Buy",
       "eps_growth_12m_pct": 46.1,
-      "peg": 1.04,
+      "peg": 1.03,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 46.1%, PEG 1.04"
+      "note_kr": "EPS 성장 46.1%, PEG 1.03"
     },
     {
       "ticker": "CEG",
@@ -246,11 +202,11 @@
       "mentions_7d": null,
       "consensus": "Strong Buy",
       "eps_growth_12m_pct": 16.2,
-      "peg": 1.44,
+      "peg": 1.42,
       "sources": [
         "yahoo"
       ],
-      "note_kr": "EPS 성장 16.2%, PEG 1.44"
+      "note_kr": "EPS 성장 16.2%, PEG 1.42"
     }
   ],
   "notes": "가격·펀더멘털은 yfinance(Yahoo Finance), 애널리스트 컨센서스는 Alpha Vantage 우선(실패 시 yfinance 폴백) 기준. 매수 전 증권사 공식 데이터로 재확인 필요."
